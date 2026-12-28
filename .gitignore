@@ -1,0 +1,10 @@
+# installed or downloaded by npm install and voice/setup.sh
+node_modules
+voice/.venv
+voice/models
+# made while running
+__pycache__/
+*.log
+# keys and private settings
+.env*
+keys.json
